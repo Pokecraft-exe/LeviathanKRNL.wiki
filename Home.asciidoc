@@ -1,0 +1,20 @@
+# Index
+
+## Welcome to the LeviathanKRNL wiki!
+
+### This wiki helps you to use and build an application for Leviathan Kernel
+
+### How to use
+
+Leviathan Kernel no have any mouse driver but you can use Keyboard to use the graphical cursor ;)
+
+numpad: 8 Cursor Up
+numpad: 6 Cursor Right
+numpad: 4 Cursor Left
+numpad: 2 Cursor Down
+numpad: 5 Left Click
+numpad: 0 Right Click
+
+### How to build an application
+
+actually, it is impossible >:( sorry
