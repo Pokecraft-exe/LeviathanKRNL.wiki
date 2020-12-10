@@ -1,1 +1,1 @@
-#index
+<a href="https://github.com/Pokecraft-exe/LeviathanKRNL/wiki/Index/">index</a>
