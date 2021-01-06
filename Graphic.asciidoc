@@ -6,4 +6,6 @@ you compile with the GCC cross-compiler x86_64-elf and use the linker to link to
 
 ** Make a window
 
-to make a window, +struct window* NAME = window(location_x, location_y, size_x, size_y, "NAME"); //actually the color is only white+ .
+/* DISPONIBLE */
+
+to make a window, + struct window* NAME = window(location_x, location_y, size_x, size_y, "NAME"); //actually the color is only white + .
