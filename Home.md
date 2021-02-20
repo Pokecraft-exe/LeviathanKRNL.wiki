@@ -5,19 +5,7 @@
 
 ### How to use
 
-Leviathan Kernel no have any mouse driver but you can use Keyboard to use the graphical cursor ;)
-
-Numpad: 8 Cursor Up
-
-Numpad: 6 Cursor Right
-
-Numpad: 4 Cursor Left
-
-Numpad: 2 Cursor Down
-
-Numpad: 5 Left Click
-
-Numpad: 0 Right Click
+Leviathan Kernel has a mouse driver but it is buggy, so be slow!
 
 ### How to build an application
 
