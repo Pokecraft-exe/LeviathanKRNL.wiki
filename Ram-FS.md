@@ -3,24 +3,29 @@
 #import the ramfs:
 `#import "H/ramfs.h`
 
-#Create a file: Directory.NewFile(name, extention)
+#Create a partition:
+`Directory Directory(name);`
 
-#Go to a directory: Directory.cd(name)
+#Create a file:
+`Directory.NewFile(name, extention);`
 
-#List directory: 
-Directory.ls()
+#Go to a directory:
+`Directory.cd(name);`
+
+#List directory:
+`Directory.ls();`
 
 #New directory:
-Directory.NewDirectory(Name)
+`Directory.NewDirectory(Name);`
 
 #Open a file:
-File * name = Directory.open(name,ext)
+`File * name = Directory.open(name,ext);`
 
 #Read a file:
- name.Read()
+`name.Read();`
 
 #Write a file:
 
-Erase: name.Write(content)
+Erase: `name.Write(content);`
 
-Append: name.Append(content)
+Append: `name.Append(content);`
