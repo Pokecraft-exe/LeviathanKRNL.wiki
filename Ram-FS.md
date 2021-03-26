@@ -1,11 +1,26 @@
 ### Use the Ram FS
 
-Create a file: Directory.NewFile(name, extention)
+#import the ramfs:
+`#import "H/ramfs.h`
 
-Go to a directory: Directory.cd(name)
+#Create a file: Directory.NewFile(name, extention)
 
-List directory: Directory.ls()
+#Go to a directory: Directory.cd(name)
 
-New directory: directory. NewDirectory(Name)
+#List directory: 
+Directory.ls()
 
-Read a file:
+#New directory:
+Directory.NewDirectory(Name)
+
+#Open a file:
+File * name = Directory.open(name,ext)
+
+#Read a file:
+ name.Read()
+
+#Write a file:
+
+Erase: name.Write(content)
+
+Append: name.Append(content)
